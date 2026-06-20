@@ -14,15 +14,13 @@ public class Submarine extends Vessel{
     @Override
     public void prepareForLap() {
         if(roundsLeftStopped>0){
-            actualSpeed = 0;
+            actualSpeed=0;
             roundsLeftStopped--;
-        } else {
-            if(Dice.randomBreakDown()){
-                    roundsLeftStopped=2;
-                    actualSpeed=0;
-        } else {
+        }else if ( Dice.randomBreakDown()){
+            roundsLeftStopped=2;
+            actualSpeed=0;
+        }else{
             actualSpeed = NORMAL_SPEED;
-        }
         }
     }
 }

@@ -56,6 +56,6 @@ public class Dice {
     }
 
     public static boolean randomBreakDown() {
-        return random.nextInt(0, 6) < 100;
+        return random.nextInt(0, 101) < 6;
     }
 }
