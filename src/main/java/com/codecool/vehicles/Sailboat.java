@@ -2,7 +2,11 @@ package com.codecool.vehicles;
 
 public class Sailboat extends Vessel {
     private String name;
-    private int normalSpeed;
+    private static final int NORMAL_SPEED = 100;
+
+    public Sailboat(){
+        super(NORMAL_SPEED);
+    }
 
     @Override
     public void prepareForLap() {

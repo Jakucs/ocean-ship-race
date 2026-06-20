@@ -1,13 +1,20 @@
 package com.codecool;
 
+import com.codecool.vehicles.Vessel;
+
+import java.util.ArrayList;
+import java.util.List;
+
 public class OceanRace {
+
+    List<Vessel> vessels = new ArrayList<>();
 
     public OceanRace(){
 
     }
 
-    public void registerRacer(){
-
+    public void registerRacer(Vessel vessel){
+        vessels.add(vessel);
     }
 
     public void simulateRace(){
@@ -15,7 +22,10 @@ public class OceanRace {
     }
 
     public void printRaceResults(){
-
+        System.out.println("=== RACE RESULTS ===");
+        for(Vessel vessel : vessels){
+            System.out.println("vessel: " + vessel);
+        }
     }
 
     public boolean isOilSlickActive(){
