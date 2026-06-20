@@ -8,6 +8,7 @@ import java.util.List;
 public class OceanRace {
 
     List<Vessel> vessels = new ArrayList<>();
+    private int NUMBER_OF_LAPS = 50;
 
     public OceanRace(){
 
@@ -18,9 +19,11 @@ public class OceanRace {
     }
 
     public void simulateRace(){
-        for(Vessel vessel : vessels){
-            vessel.prepareForLap();
-            vessel.moveForADay();
+        for(int i = 0; i<NUMBER_OF_LAPS; i++){
+            for(Vessel vessel : vessels){
+                vessel.prepareForLap();
+                vessel.moveForADay();
+            }
         }
     }
 
