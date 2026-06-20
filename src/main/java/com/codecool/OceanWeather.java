@@ -1,14 +1,16 @@
 package com.codecool;
 
-public class OceanWeather {
+import com.codecool.util.Dice;
 
-    private boolean stormy;
+public class OceanWeather {
+    private int CHANCE_OF_STORM = 30;
+    private static boolean stormy;
 
     public void advance(){
-
+        stormy = Dice.isStormy(CHANCE_OF_STORM);
     }
 
-    public boolean isStormy(){
-        return false;
+    public static boolean isStormy(){
+        return stormy;
     }
 }

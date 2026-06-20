@@ -18,7 +18,10 @@ public class OceanRace {
     }
 
     public void simulateRace(){
-
+        for(Vessel vessel : vessels){
+            vessel.prepareForLap();
+            vessel.moveForADay();
+        }
     }
 
     public void printRaceResults(){

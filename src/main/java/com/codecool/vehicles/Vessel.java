@@ -5,10 +5,12 @@ import com.codecool.util.Dice;
 public abstract class Vessel {
     private String name;
     private double distanceTravelled = 0;
-    private double actualSpeed;
+    protected double actualSpeed;
     private double normalSpeed;
     public abstract void prepareForLap();
-    private int moveForADay;
+    public void moveForADay(){
+        distanceTravelled+=actualSpeed;
+    };
 
     public Vessel(int normalSpeed){
         this.name = Dice.randomName();
