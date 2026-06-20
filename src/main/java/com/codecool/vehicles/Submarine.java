@@ -16,14 +16,13 @@ public class Submarine extends Vessel{
         if(roundsLeftStopped>0){
             actualSpeed = 0;
             roundsLeftStopped--;
-        } else{
-            actualSpeed = NORMAL_SPEED;
+        } else {
             if(Dice.randomBreakDown()){
-                roundsLeftStopped=2;
-                actualSpeed=0;
-            }else {
-                actualSpeed = NORMAL_SPEED;
-            }
+                    roundsLeftStopped=2;
+                    actualSpeed=0;
+        } else {
+            actualSpeed = NORMAL_SPEED;
+        }
         }
     }
 }
